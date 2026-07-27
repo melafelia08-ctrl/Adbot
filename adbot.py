@@ -24,7 +24,7 @@ from telegram.constants import ParseMode
 # ═══════════════════════════════════════════════════════
 # 🔧 CONFIGURATION
 # ═══════════════════════════════════════════════════════
-TOKEN = "8998487358:AAFUQ5l6uk1tT9jwg-gro-VaNwKkOp3Aki0"
+TOKEN = "8261132027:AAGOT1Ojh4CtjY-2o2dYdOKJAzk2C4IYlKk"
 OWNER_ID = 8502412097
 PASSWORD = "SODO"
 DATA_FILE = "bot_data.json"
